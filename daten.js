@@ -1,16 +1,16 @@
 window.DATEN = {
- "follower": 1753,
+ "follower": 1754,
  "konten": {
   "tiktok": {
-   "n": 1753,
-   "stand": "2026-12-03T08:00:01+01:00"
+   "n": 1754,
+   "stand": "2026-12-03T14:14:18+01:00"
   },
   "instagram": {
    "n": 721,
    "stand": "2026-12-03T04:49:26.879Z"
   }
  },
- "stand": "2026-12-03T08:00:01+01:00",
+ "stand": "2026-12-03T14:14:18+01:00",
  "ziele": {
   "tiktok": 1000,
   "instagram": 500
@@ -123,11 +123,11 @@ window.DATEN = {
   "iter": 250000,
   "liste": [
    {
-    "s": "kxM06UrwsetnmPSBb+fcUg==",
-    "iv": "AkqaWZ82cbnQSiak",
-    "c": "nq29CBLl6KxPh3gw0B56NrLOSpeg2gOof3KkGW9Hy16t9c0/jRjC8vdvt7iskTDbvCvSXKBGEwMN+vNK/z0rCcnSdPH1Xnm0hH7ytuND3vrLOCs8tSJtCw/pwzBhz5iY/aU="
+    "s": "9GD4RyinPRwAkAc5vs85qA==",
+    "iv": "mRWq985GKweGc4BR",
+    "c": "HEIbrT18iqGTD8FnCXBu/laxBorKYVsMKcK2X3LmVcAFkJipC+B3XuC9bZiktk+sH97W6B1WFk4cS09h0owhwlhjxv7RL4+2SPDRllBdJwd9tZLbf+mBdGP/xunxhO0duIM="
    }
   ]
  },
- "gebaut": "2026-12-03T08:00"
+ "gebaut": "2026-12-03T14:14"
 };
